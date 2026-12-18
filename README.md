@@ -1,5 +1,5 @@
 ﻿# RecallMind
-
+hii guys
 Turn your own notes into a study plan, quizzes, flashcards, summaries, and other requested study aids.
 
 **[Open the live app](https://asuwathkumaresh07-cyber.github.io/recallmind/)**
